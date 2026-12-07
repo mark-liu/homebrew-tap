@@ -1,25 +1,25 @@
 class Mcpguard < Formula
   desc "Transparent MCP stdio proxy — scans tool results for prompt injection and compresses payloads before they reach the LLM"
   homepage "https://github.com/mark-liu/mcpguard"
-  version "0.4.4"
+  version "0.4.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.4/mcpguard-aarch64-apple-darwin.tar.xz"
-      sha256 "1076d1a47e34076b7ae5e0ed5363468da61688d4bd1ce7e424394a7d59e43c26"
+      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.5/mcpguard-aarch64-apple-darwin.tar.xz"
+      sha256 "5c4a08d1cffbaf023ed9d73e3b937aa6f07c5b8f6b954acd5f579567c34dca77"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.4/mcpguard-x86_64-apple-darwin.tar.xz"
-      sha256 "760f5412726a19768f181fc387dd4fafead4d982db629e929ea08bdbaac8b49e"
+      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.5/mcpguard-x86_64-apple-darwin.tar.xz"
+      sha256 "410b59fa4d6bbc5c82ba51eb54ed1391f9bda81856384e1253d18a78e9fb82e7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.4/mcpguard-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "415f077ebb255f07bf5d0e295199fd96cda8e9df5e52447195c3d73b2b6d9766"
+      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.5/mcpguard-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1b87d95ebc13ed3e17f7111ab9924d1f9890d89bdf6d64da9264d90cad8c5d8b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.4/mcpguard-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c708665cff68f92626104b71459861d15bb451294640e184712938b9a22e9494"
+      url "https://github.com/mark-liu/mcpguard/releases/download/v0.4.5/mcpguard-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "899020b258d9f781be263b5f57edf14dd694fc6d6668a712a3667c8ef6c6dabf"
     end
   end
   license "MIT OR GPL-3.0"
