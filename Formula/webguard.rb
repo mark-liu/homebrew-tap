@@ -1,25 +1,25 @@
 class Webguard < Formula
   desc "Secure MCP server — scans web content for prompt injection before it enters LLM context"
   homepage "https://github.com/mark-liu/webguard"
-  version "0.5.8"
+  version "0.5.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mark-liu/webguard/releases/download/v0.5.8/webguard-aarch64-apple-darwin.tar.xz"
-      sha256 "01155ca570cd19f4b9b440725618e6360611347b9e217285d50db6c9b0729aa3"
+      url "https://github.com/mark-liu/webguard/releases/download/v0.5.9/webguard-aarch64-apple-darwin.tar.xz"
+      sha256 "576aafed25ebb7ce87efbbfb28008d975e614dcf184b5487306184e49c6ce9f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mark-liu/webguard/releases/download/v0.5.8/webguard-x86_64-apple-darwin.tar.xz"
-      sha256 "8b55d1e90d6eb9980e6aa7712095c775432f29e16fc16536681f8ba080e1fde5"
+      url "https://github.com/mark-liu/webguard/releases/download/v0.5.9/webguard-x86_64-apple-darwin.tar.xz"
+      sha256 "18b1eddbe6c3f75a9d80c4b4b6b9a8d1441be5b12a8d17e777d0a4e2cdb98761"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mark-liu/webguard/releases/download/v0.5.8/webguard-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "63f0d31a75eca514fa5bdaf09bdf6b513c6d84083f885ad8f684d94a761370f4"
+      url "https://github.com/mark-liu/webguard/releases/download/v0.5.9/webguard-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2ad39c4d5fa734c8a71747264719bd66073814edf07e12a6a5737567d09ca8fd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mark-liu/webguard/releases/download/v0.5.8/webguard-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8d8cf0180714149c164fe0f54dcba4787ac854bd9f6b8d54c03bb0b981ecf484"
+      url "https://github.com/mark-liu/webguard/releases/download/v0.5.9/webguard-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c6ae435ef76ad49264609b310d78e7abf88b9421c5aca14add75b57bb1a43d66"
     end
   end
   license "MIT OR GPL-3.0"
